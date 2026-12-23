@@ -61,31 +61,61 @@ Computer Engineering student at **Ostim Technical University** ('27). Focused on
   <tr>
     <td width="50%" valign="top">
       <b>Languages</b><br/>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=dart,typescript,javascript,python,html,css&theme=dark" alt="Languages" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/dart-dark.svg" width="44" alt="Dart" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/typescript.svg" width="44" alt="TypeScript" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/javascript.svg" width="44" alt="JavaScript" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/python-dark.svg" width="44" alt="Python" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/html.svg" width="44" alt="HTML" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/css.svg" width="44" alt="CSS" />
     </td>
     <td width="50%" valign="top">
       <b>Mobile</b><br/>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=flutter,expo,reactnative,android,apple,firebase&theme=dark" alt="Mobile" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/flutter-dark.svg" width="44" alt="Flutter" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/expo-dark.svg" width="44" alt="Expo" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/reactnative-dark.svg" width="44" alt="React Native" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/android-dark.svg" width="44" alt="Android" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/apple-dark.svg" width="44" alt="Apple" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/firebase-dark.svg" width="44" alt="Firebase" />
     </td>
   </tr>
   <tr>
     <td valign="top">
       <b>Web</b><br/>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,vite,tailwindcss,vercel&theme=dark" alt="Web" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/react-dark.svg" width="44" alt="React" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/nextjs-dark.svg" width="44" alt="Next.js" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/vite-dark.svg" width="44" alt="Vite" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/tailwindcss-dark.svg" width="44" alt="Tailwind CSS" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/vercel-dark.svg" width="44" alt="Vercel" />
     </td>
     <td valign="top">
       <b>Backend & Data</b><br/>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,expressjs,fastapi,postgresql,mongodb,redis&theme=dark" alt="Backend" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/nodejs-dark.svg" width="44" alt="Node.js" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/expressjs-dark.svg" width="44" alt="Express.js" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/fastapi.svg" width="44" alt="FastAPI" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/postgresql-dark.svg" width="44" alt="PostgreSQL" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/mongodb.svg" width="44" alt="MongoDB" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/redis-dark.svg" width="44" alt="Redis" />
     </td>
   </tr>
   <tr>
     <td valign="top">
       <b>AI & Realtime</b><br/>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=claude,chatgpt,gemini,ollama,qdrant,websocket&theme=dark" alt="AI" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/claude-dark.svg" width="44" alt="Claude" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/chatgpt-dark.svg" width="44" alt="ChatGPT" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/gemini-dark.svg" width="44" alt="Gemini" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/ollama-dark.svg" width="44" alt="Ollama" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/qdrant-dark.svg" width="44" alt="Qdrant" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/websocket-dark.svg" width="44" alt="WebSocket" />
     </td>
     <td valign="top">
       <b>Infra & Tools</b><br/>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=docker,linux,ubuntu,cloudflare,turborepo,git,github&theme=dark" alt="Infra" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/docker-dark.svg" width="44" alt="Docker" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/linux-dark.svg" width="44" alt="Linux" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/ubuntu.svg" width="44" alt="Ubuntu" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/cloudflare-dark.svg" width="44" alt="Cloudflare" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/turborepo-dark.svg" width="44" alt="Turborepo" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/git-dark.svg" width="44" alt="Git" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/github-dark.svg" width="44" alt="GitHub" />
     </td>
   </tr>
 </table>
